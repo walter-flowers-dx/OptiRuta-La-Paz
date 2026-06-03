@@ -1,0 +1,12 @@
+# Ignorar entorno virtual y caché de Python (Backend)
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Ignorar módulos pesados de Node (Frontend)
+frontend/node_modules/
+frontend/dist/
+
+# Ignorar variables de entorno o archivos del sistema
+.env
+.DS_Store
